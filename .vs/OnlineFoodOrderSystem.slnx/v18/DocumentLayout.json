@@ -1,0 +1,224 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\bhautik.ranpara\\source\\repos\\MCPs\\OnlineFoodOrderSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7213669E-A9BB-7A8E-ABDB-6E29451E7105}|OnlineFoodOrderSystem.Infrastructure\\OnlineFoodOrderSystem.Infrastructure.csproj|c:\\users\\bhautik.ranpara\\source\\repos\\mcps\\onlinefoodordersystem\\onlinefoodordersystem.infrastructure\\configuration\\deliverypartnerconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7213669E-A9BB-7A8E-ABDB-6E29451E7105}|OnlineFoodOrderSystem.Infrastructure\\OnlineFoodOrderSystem.Infrastructure.csproj|solutionrelative:onlinefoodordersystem.infrastructure\\configuration\\deliverypartnerconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2022F5AB-4F50-6932-61D0-EFBB2AC0B3D7}|OnlineFoodOrderSystem.Domain\\OnlineFoodOrderSystem.Domain.csproj|c:\\users\\bhautik.ranpara\\source\\repos\\mcps\\onlinefoodordersystem\\onlinefoodordersystem.domain\\entities\\deliverypartner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2022F5AB-4F50-6932-61D0-EFBB2AC0B3D7}|OnlineFoodOrderSystem.Domain\\OnlineFoodOrderSystem.Domain.csproj|solutionrelative:onlinefoodordersystem.domain\\entities\\deliverypartner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7213669E-A9BB-7A8E-ABDB-6E29451E7105}|OnlineFoodOrderSystem.Infrastructure\\OnlineFoodOrderSystem.Infrastructure.csproj|c:\\users\\bhautik.ranpara\\source\\repos\\mcps\\onlinefoodordersystem\\onlinefoodordersystem.infrastructure\\configuration\\customerconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7213669E-A9BB-7A8E-ABDB-6E29451E7105}|OnlineFoodOrderSystem.Infrastructure\\OnlineFoodOrderSystem.Infrastructure.csproj|solutionrelative:onlinefoodordersystem.infrastructure\\configuration\\customerconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2022F5AB-4F50-6932-61D0-EFBB2AC0B3D7}|OnlineFoodOrderSystem.Domain\\OnlineFoodOrderSystem.Domain.csproj|c:\\users\\bhautik.ranpara\\source\\repos\\mcps\\onlinefoodordersystem\\onlinefoodordersystem.domain\\entities\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2022F5AB-4F50-6932-61D0-EFBB2AC0B3D7}|OnlineFoodOrderSystem.Domain\\OnlineFoodOrderSystem.Domain.csproj|solutionrelative:onlinefoodordersystem.domain\\entities\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2022F5AB-4F50-6932-61D0-EFBB2AC0B3D7}|OnlineFoodOrderSystem.Domain\\OnlineFoodOrderSystem.Domain.csproj|c:\\users\\bhautik.ranpara\\source\\repos\\mcps\\onlinefoodordersystem\\onlinefoodordersystem.domain\\entities\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2022F5AB-4F50-6932-61D0-EFBB2AC0B3D7}|OnlineFoodOrderSystem.Domain\\OnlineFoodOrderSystem.Domain.csproj|solutionrelative:onlinefoodordersystem.domain\\entities\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2022F5AB-4F50-6932-61D0-EFBB2AC0B3D7}|OnlineFoodOrderSystem.Domain\\OnlineFoodOrderSystem.Domain.csproj|c:\\users\\bhautik.ranpara\\source\\repos\\mcps\\onlinefoodordersystem\\onlinefoodordersystem.domain\\entities\\restaurant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2022F5AB-4F50-6932-61D0-EFBB2AC0B3D7}|OnlineFoodOrderSystem.Domain\\OnlineFoodOrderSystem.Domain.csproj|solutionrelative:onlinefoodordersystem.domain\\entities\\restaurant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2022F5AB-4F50-6932-61D0-EFBB2AC0B3D7}|OnlineFoodOrderSystem.Domain\\OnlineFoodOrderSystem.Domain.csproj|c:\\users\\bhautik.ranpara\\source\\repos\\mcps\\onlinefoodordersystem\\onlinefoodordersystem.domain\\entities\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2022F5AB-4F50-6932-61D0-EFBB2AC0B3D7}|OnlineFoodOrderSystem.Domain\\OnlineFoodOrderSystem.Domain.csproj|solutionrelative:onlinefoodordersystem.domain\\entities\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2022F5AB-4F50-6932-61D0-EFBB2AC0B3D7}|OnlineFoodOrderSystem.Domain\\OnlineFoodOrderSystem.Domain.csproj|c:\\users\\bhautik.ranpara\\source\\repos\\mcps\\onlinefoodordersystem\\onlinefoodordersystem.domain\\entities\\menuitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2022F5AB-4F50-6932-61D0-EFBB2AC0B3D7}|OnlineFoodOrderSystem.Domain\\OnlineFoodOrderSystem.Domain.csproj|solutionrelative:onlinefoodordersystem.domain\\entities\\menuitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2022F5AB-4F50-6932-61D0-EFBB2AC0B3D7}|OnlineFoodOrderSystem.Domain\\OnlineFoodOrderSystem.Domain.csproj|c:\\users\\bhautik.ranpara\\source\\repos\\mcps\\onlinefoodordersystem\\onlinefoodordersystem.domain\\enums\\orderstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2022F5AB-4F50-6932-61D0-EFBB2AC0B3D7}|OnlineFoodOrderSystem.Domain\\OnlineFoodOrderSystem.Domain.csproj|solutionrelative:onlinefoodordersystem.domain\\enums\\orderstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2022F5AB-4F50-6932-61D0-EFBB2AC0B3D7}|OnlineFoodOrderSystem.Domain\\OnlineFoodOrderSystem.Domain.csproj|c:\\users\\bhautik.ranpara\\source\\repos\\mcps\\onlinefoodordersystem\\onlinefoodordersystem.domain\\enums\\paymentstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2022F5AB-4F50-6932-61D0-EFBB2AC0B3D7}|OnlineFoodOrderSystem.Domain\\OnlineFoodOrderSystem.Domain.csproj|solutionrelative:onlinefoodordersystem.domain\\enums\\paymentstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2022F5AB-4F50-6932-61D0-EFBB2AC0B3D7}|OnlineFoodOrderSystem.Domain\\OnlineFoodOrderSystem.Domain.csproj|c:\\users\\bhautik.ranpara\\source\\repos\\mcps\\onlinefoodordersystem\\onlinefoodordersystem.domain\\common\\auditableentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2022F5AB-4F50-6932-61D0-EFBB2AC0B3D7}|OnlineFoodOrderSystem.Domain\\OnlineFoodOrderSystem.Domain.csproj|solutionrelative:onlinefoodordersystem.domain\\common\\auditableentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2022F5AB-4F50-6932-61D0-EFBB2AC0B3D7}|OnlineFoodOrderSystem.Domain\\OnlineFoodOrderSystem.Domain.csproj|c:\\users\\bhautik.ranpara\\source\\repos\\mcps\\onlinefoodordersystem\\onlinefoodordersystem.domain\\common\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2022F5AB-4F50-6932-61D0-EFBB2AC0B3D7}|OnlineFoodOrderSystem.Domain\\OnlineFoodOrderSystem.Domain.csproj|solutionrelative:onlinefoodordersystem.domain\\common\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DeliveryPartnerConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\bhautik.ranpara\\source\\repos\\MCPs\\OnlineFoodOrderSystem\\OnlineFoodOrderSystem.Infrastructure\\Configuration\\DeliveryPartnerConfiguration.cs",
+              "RelativeDocumentMoniker": "OnlineFoodOrderSystem.Infrastructure\\Configuration\\DeliveryPartnerConfiguration.cs",
+              "ToolTip": "C:\\Users\\bhautik.ranpara\\source\\repos\\MCPs\\OnlineFoodOrderSystem\\OnlineFoodOrderSystem.Infrastructure\\Configuration\\DeliveryPartnerConfiguration.cs",
+              "RelativeToolTip": "OnlineFoodOrderSystem.Infrastructure\\Configuration\\DeliveryPartnerConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-10T11:28:44.316Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CustomerConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\bhautik.ranpara\\source\\repos\\MCPs\\OnlineFoodOrderSystem\\OnlineFoodOrderSystem.Infrastructure\\Configuration\\CustomerConfiguration.cs",
+              "RelativeDocumentMoniker": "OnlineFoodOrderSystem.Infrastructure\\Configuration\\CustomerConfiguration.cs",
+              "ToolTip": "C:\\Users\\bhautik.ranpara\\source\\repos\\MCPs\\OnlineFoodOrderSystem\\OnlineFoodOrderSystem.Infrastructure\\Configuration\\CustomerConfiguration.cs",
+              "RelativeToolTip": "OnlineFoodOrderSystem.Infrastructure\\Configuration\\CustomerConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-10T11:00:31.054Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DeliveryPartner.cs",
+              "DocumentMoniker": "C:\\Users\\bhautik.ranpara\\source\\repos\\MCPs\\OnlineFoodOrderSystem\\OnlineFoodOrderSystem.Domain\\Entities\\DeliveryPartner.cs",
+              "RelativeDocumentMoniker": "OnlineFoodOrderSystem.Domain\\Entities\\DeliveryPartner.cs",
+              "ToolTip": "C:\\Users\\bhautik.ranpara\\source\\repos\\MCPs\\OnlineFoodOrderSystem\\OnlineFoodOrderSystem.Domain\\Entities\\DeliveryPartner.cs",
+              "RelativeToolTip": "OnlineFoodOrderSystem.Domain\\Entities\\DeliveryPartner.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-10T10:43:30.028Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "PaymentStatus.cs",
+              "DocumentMoniker": "C:\\Users\\bhautik.ranpara\\source\\repos\\MCPs\\OnlineFoodOrderSystem\\OnlineFoodOrderSystem.Domain\\Enums\\PaymentStatus.cs",
+              "RelativeDocumentMoniker": "OnlineFoodOrderSystem.Domain\\Enums\\PaymentStatus.cs",
+              "ToolTip": "C:\\Users\\bhautik.ranpara\\source\\repos\\MCPs\\OnlineFoodOrderSystem\\OnlineFoodOrderSystem.Domain\\Enums\\PaymentStatus.cs",
+              "RelativeToolTip": "OnlineFoodOrderSystem.Domain\\Enums\\PaymentStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-10T10:35:57.406Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "OrderStatus.cs",
+              "DocumentMoniker": "C:\\Users\\bhautik.ranpara\\source\\repos\\MCPs\\OnlineFoodOrderSystem\\OnlineFoodOrderSystem.Domain\\Enums\\OrderStatus.cs",
+              "RelativeDocumentMoniker": "OnlineFoodOrderSystem.Domain\\Enums\\OrderStatus.cs",
+              "ToolTip": "C:\\Users\\bhautik.ranpara\\source\\repos\\MCPs\\OnlineFoodOrderSystem\\OnlineFoodOrderSystem.Domain\\Enums\\OrderStatus.cs",
+              "RelativeToolTip": "OnlineFoodOrderSystem.Domain\\Enums\\OrderStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-10T10:35:03.396Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\bhautik.ranpara\\source\\repos\\MCPs\\OnlineFoodOrderSystem\\OnlineFoodOrderSystem.Domain\\Entities\\Order.cs",
+              "RelativeDocumentMoniker": "OnlineFoodOrderSystem.Domain\\Entities\\Order.cs",
+              "ToolTip": "C:\\Users\\bhautik.ranpara\\source\\repos\\MCPs\\OnlineFoodOrderSystem\\OnlineFoodOrderSystem.Domain\\Entities\\Order.cs",
+              "RelativeToolTip": "OnlineFoodOrderSystem.Domain\\Entities\\Order.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwA4AAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-10T10:33:08.376Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "C:\\Users\\bhautik.ranpara\\source\\repos\\MCPs\\OnlineFoodOrderSystem\\OnlineFoodOrderSystem.Domain\\Entities\\Customer.cs",
+              "RelativeDocumentMoniker": "OnlineFoodOrderSystem.Domain\\Entities\\Customer.cs",
+              "ToolTip": "C:\\Users\\bhautik.ranpara\\source\\repos\\MCPs\\OnlineFoodOrderSystem\\OnlineFoodOrderSystem.Domain\\Entities\\Customer.cs",
+              "RelativeToolTip": "OnlineFoodOrderSystem.Domain\\Entities\\Customer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAQAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-10T10:29:24.481Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "OrderItem.cs",
+              "DocumentMoniker": "C:\\Users\\bhautik.ranpara\\source\\repos\\MCPs\\OnlineFoodOrderSystem\\OnlineFoodOrderSystem.Domain\\Entities\\OrderItem.cs",
+              "RelativeDocumentMoniker": "OnlineFoodOrderSystem.Domain\\Entities\\OrderItem.cs",
+              "ToolTip": "C:\\Users\\bhautik.ranpara\\source\\repos\\MCPs\\OnlineFoodOrderSystem\\OnlineFoodOrderSystem.Domain\\Entities\\OrderItem.cs",
+              "RelativeToolTip": "OnlineFoodOrderSystem.Domain\\Entities\\OrderItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-10T10:15:14.205Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MenuItem.cs",
+              "DocumentMoniker": "C:\\Users\\bhautik.ranpara\\source\\repos\\MCPs\\OnlineFoodOrderSystem\\OnlineFoodOrderSystem.Domain\\Entities\\MenuItem.cs",
+              "RelativeDocumentMoniker": "OnlineFoodOrderSystem.Domain\\Entities\\MenuItem.cs",
+              "ToolTip": "C:\\Users\\bhautik.ranpara\\source\\repos\\MCPs\\OnlineFoodOrderSystem\\OnlineFoodOrderSystem.Domain\\Entities\\MenuItem.cs",
+              "RelativeToolTip": "OnlineFoodOrderSystem.Domain\\Entities\\MenuItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-10T10:05:40.544Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Restaurant.cs",
+              "DocumentMoniker": "C:\\Users\\bhautik.ranpara\\source\\repos\\MCPs\\OnlineFoodOrderSystem\\OnlineFoodOrderSystem.Domain\\Entities\\Restaurant.cs",
+              "RelativeDocumentMoniker": "OnlineFoodOrderSystem.Domain\\Entities\\Restaurant.cs",
+              "ToolTip": "C:\\Users\\bhautik.ranpara\\source\\repos\\MCPs\\OnlineFoodOrderSystem\\OnlineFoodOrderSystem.Domain\\Entities\\Restaurant.cs",
+              "RelativeToolTip": "OnlineFoodOrderSystem.Domain\\Entities\\Restaurant.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-10T10:02:56.414Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AuditableEntity.cs",
+              "DocumentMoniker": "C:\\Users\\bhautik.ranpara\\source\\repos\\MCPs\\OnlineFoodOrderSystem\\OnlineFoodOrderSystem.Domain\\Common\\AuditableEntity.cs",
+              "RelativeDocumentMoniker": "OnlineFoodOrderSystem.Domain\\Common\\AuditableEntity.cs",
+              "ToolTip": "C:\\Users\\bhautik.ranpara\\source\\repos\\MCPs\\OnlineFoodOrderSystem\\OnlineFoodOrderSystem.Domain\\Common\\AuditableEntity.cs",
+              "RelativeToolTip": "OnlineFoodOrderSystem.Domain\\Common\\AuditableEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-10T09:56:49.727Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "C:\\Users\\bhautik.ranpara\\source\\repos\\MCPs\\OnlineFoodOrderSystem\\OnlineFoodOrderSystem.Domain\\Common\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "OnlineFoodOrderSystem.Domain\\Common\\BaseEntity.cs",
+              "ToolTip": "C:\\Users\\bhautik.ranpara\\source\\repos\\MCPs\\OnlineFoodOrderSystem\\OnlineFoodOrderSystem.Domain\\Common\\BaseEntity.cs",
+              "RelativeToolTip": "OnlineFoodOrderSystem.Domain\\Common\\BaseEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-10T09:55:53.46Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

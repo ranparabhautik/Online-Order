@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="OnlineFoodOrderSystem.API/OnlineFoodOrderSystem.API.csproj" />
+  <Project Path="OnlineFoodOrderSystem.Application/OnlineFoodOrderSystem.Application.csproj" />
+  <Project Path="OnlineFoodOrderSystem.Domain/OnlineFoodOrderSystem.Domain.csproj" />
+  <Project Path="OnlineFoodOrderSystem.Infrastructure/OnlineFoodOrderSystem.Infrastructure.csproj" />
+</Solution>
